@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/its_my_India/static/css/main.4687c8b2.css",
-    "main.js": "/its_my_India/static/js/main.2a755888.js",
-    "static/js/25.83f8d485.chunk.js": "/its_my_India/static/js/25.83f8d485.chunk.js",
+    "main.js": "/its_my_India/static/js/main.1f252253.js",
+    "static/js/25.ddd9aefa.chunk.js": "/its_my_India/static/js/25.ddd9aefa.chunk.js",
     "index.html": "/its_my_India/index.html",
     "main.4687c8b2.css.map": "/its_my_India/static/css/main.4687c8b2.css.map",
-    "main.2a755888.js.map": "/its_my_India/static/js/main.2a755888.js.map"
+    "main.1f252253.js.map": "/its_my_India/static/js/main.1f252253.js.map"
   },
   "entrypoints": [
     "static/css/main.4687c8b2.css",
-    "static/js/main.2a755888.js"
+    "static/js/main.1f252253.js"
   ]
 }
